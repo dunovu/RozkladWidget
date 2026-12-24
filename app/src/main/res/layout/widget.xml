@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:padding="16dp" android:background="@drawable/widget_bg">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center_vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="СЕЙЧАС УРОК" android:textColor="#BDBDBD" android:textStyle="bold" android:textSize="12sp"/>
+        <TextView android:id="@+id/current_subject" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Расписание" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="23sp" android:maxLines="2"/>
+        <TextView android:id="@+id/current_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="09:00 – 09:45" android:textColor="#FFFFFF" android:textSize="16sp"/>
+        <TextView android:id="@+id/countdown" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="До конца: —" android:textColor="#999999" android:textSize="12sp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="112dp" android:layout_height="match_parent" android:layout_marginStart="10dp" android:padding="12dp" android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/next_bg">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ДАЛЕЕ" android:textColor="#BDBDBD" android:textStyle="bold" android:textSize="12sp"/>
+        <TextView android:id="@+id/next_subject" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Следующий урок" android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="16sp" android:maxLines="3"/>
+        <TextView android:id="@+id/next_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="09:55" android:textColor="#BDBDBD" android:textSize="12sp"/>
+    </LinearLayout>
+</LinearLayout>
